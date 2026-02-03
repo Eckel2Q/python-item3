@@ -1,0 +1,2 @@
+pygame
+# pywin32 - Windows-only, cannot be installed on Linux
